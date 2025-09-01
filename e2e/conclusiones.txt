@@ -1,0 +1,29 @@
+CONCLUCIONES - PRUEBAS END TO END SAUCEDEMO
+===========================================
+
+INFORMACION TECNICA
+---------------------
+FECHA DE EJECUCIÓN: 09 de septiembre del 2025
+FRAMEWORK: Cypress 13.6.4
+DURACION: 5 a 10 segundos aproximadamente por prueba
+
+RESULTADOS OBTENIDOS
+---------------------
+
+1. FLUJO EXITOSO (CON USUARIO standard_user)
+- Se autentica sin ningun inconveniente con el usuario: standard_user y password: secret_sauce
+- Se agrega los productos sin ningun inconveniente
+- Se verifica que fueron agregados los 2 productos al carrito
+- Se completa el formulario de compra con los datos
+- Finaliza la compra cuando se muestra el mensaje "THANK YOU FOR YOUR ORDER"
+
+OPTIMIZACION IMPLEMENTADA
+--------------------------
+1. SELECCION ALEATOREA DE PRODUCTOS
+
+Se implementaron varios comandos que permiten realizar la seleccion aleatorea de produtos permitiendo:
+- Mantener una mejor cobertura de pruebas
+- Identificar errores al combinar varios productos.
+- Validar inventario de forma dinamica
+- Generar ventajas sobre selección estatica de productos.
+

@@ -1,0 +1,48 @@
+CONCLUCIONES - PRUEBAS END TO END SAUCEDEMO
+===========================================
+
+INFORMACION TECNICA
+---------------------
+FECHA DE EJECUCIÓN: 09 de septiembre del 2025
+FRAMEWORK: Cypress 13.6.4
+DURACION: 2 a 5 segundos aproximadamente por prueba
+
+ENDPOINTS PROBADOS
+---------------------
+
+1. POST - CREAR MASCOTA
+-Endpoint: /pet
+-Status: 200 OK
+-Datos enviados: Id, category, name, photoUrls, tags, status
+-Respuesta: Mascota ingresada - ID ${petId} 
+
+2. GET - CONSULTA MASCOTA
+-Endpoint: /pet/{petId}
+-Status: 200 OK
+-Validacion: Los datos son iguales a los de la creación
+-Respuesta: 
+
+3. PUT - ACTUALIZA MASCOTA
+-Endpoint: /pet
+-Status: 200 OK
+-Datos enviados: Nombre actualizado, status "sold"
+-Validacion: Los campos se actualizan de manera correcta
+
+4. GET - CONSULTA MASCOTA POR ESTADO
+-Endpoint: /pet/findByStatus
+-Status: 200 OK
+-Datos enviados:
+-Respuesta: Nuevo nombre y nuevo status verificados
+
+
+RESULTADOS OBTENIDOS
+--------------------------
+1. Ejecución de prueba completa de los 4 endpoints probados
+- Se crean las mascotas de manera correcta. 
+- Al buscar la mascota en ocasiones no aparece hasta luego de 4 a 5 segundos.
+- En ciertos momentos existe inconvenientes luego de la creación de la mascota. Ya que en ocasiones usando la busqueda (/pet/{petId}) no existe respuesta rapida retornando la respuesta 404. Para controlar este tiempo en la prueba se implementaron reintentos con espera de 1 segundo para poder completar la prueba en su totalidad.
+
+RECOMENDACIONES
+-----------------
+Se debe mejorar el tiempo de respuesta del endpoint /pet (Para creación de mascotas)
+
